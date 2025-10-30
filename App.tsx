@@ -70,10 +70,10 @@ const App: React.FC = () => {
   const Header = () => (
     <header className="w-full max-w-5xl mx-auto p-4 sm:p-6 text-center">
       <h1 className="text-4xl sm:text-5xl font-bold text-brand-text tracking-tight">
-        Gemini Learning Helper
+        LearnLeap
       </h1>
       <p className="mt-4 text-lg text-brand-text-secondary">
-        Your AI thought partner for summarizing, creating flashcards, and refining your knowledge.
+        Leap ahead in your learning. Effortlessly summarize content, create flashcards, and refine your understanding from any source.
       </p>
     </header>
   );
